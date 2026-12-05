@@ -49,3 +49,7 @@ Made with ❤️. Contribute [here](https://github.com/johnmail3443/getstartedin
 - ["Cyberescurity Career Guide" by Alyssa Miller](https://www.goodreads.com/book/show/58581779-cybersecurity-career-guide)
 - ["UNIX and Linux System Administration Handbook" by Evi Nemeth, Garth Snyder, Trent R. Hein, Ben Whaley, 5th Edition"](https://www.goodreads.com/en/book/show/8772005-unix-and-linux-system-administration-handbook)
 - ["Windows Internals, Part 1, 7th Edition"](https://www.microsoftpressstore.com/store/windows-internals-part-1-system-architecture-processes-9780735684188)
+
+# Additional Resources
+## Containers
+- [A Practical Introduction to Container Terminology](https://developers.redhat.com/blog/2018/02/22/container-terminology-practical-introduction)
