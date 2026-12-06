@@ -13,11 +13,15 @@ Made with ❤️. Contribute [here](https://github.com/hotelcasper/getstartedinc
 ### Computing
 - [Sebastion Lague - Exploring How Computers Work](https://www.youtube.com/watch?v=QZwneRb-zqA)
 - [CPU Logic Gates in Minecraft](https://www.youtube.com/watch?v=QZwneRb-zqA)
+- [How to Make a CPU](https://www.youtube.com/watch?v=vuvckBQ1bME)
 - [Nand to Tetris](https://www.nand2tetris.org)
 
 ### Networking
 - [Ben Eater - Networking Tutorial Playlist](https://www.youtube.com/watch?v=XaGXPObx2Gs&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW)
 - [Practical Networking - Networking Fundamentals Playlist](https://www.youtube.com/watch?v=bj-Yfakjllc&list=PLIFyRwBY_4bRLmKfP1KnZA6rZbRHtxmXi)
+
+### Containers
+- [A Practical Introduction to Container Terminology](https://developers.redhat.com/blog/2018/02/22/container-terminology-practical-introduction)
 
 ## Courses and Labs
 *Creating your own labs is one of the best ways to practice cybersecurity concepts and gain hands-on experience in a realistic environment. 
@@ -50,7 +54,3 @@ Made with ❤️. Contribute [here](https://github.com/hotelcasper/getstartedinc
 - ["UNIX and Linux System Administration Handbook" by Evi Nemeth, Garth Snyder, Trent R. Hein, Ben Whaley, 5th Edition"](https://www.goodreads.com/en/book/show/8772005-unix-and-linux-system-administration-handbook)
 - ["Windows Internals, Part 1, 7th Edition"](https://www.microsoftpressstore.com/store/windows-internals-part-1-system-architecture-processes-9780735684188)
 - [Cybersecurity Audiobooks GitHub Gist](https://gist.github.com/joshnck/c14e0582efd0609a6053d1f18b0a5f8e)
-
-# Additional Resources
-## Containers
-- [A Practical Introduction to Container Terminology](https://developers.redhat.com/blog/2018/02/22/container-terminology-practical-introduction)
