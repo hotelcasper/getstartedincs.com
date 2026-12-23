@@ -26,7 +26,7 @@ Made with ❤️. Contribute [here](https://github.com/hotelcasper/getstartedinc
 
 ## Courses and Labs
 *Creating your own labs is one of the best ways to practice cybersecurity concepts and gain hands-on experience in a realistic environment. 
-- If you're not sure how to create your own labs, start [here](https://taggartinstitute.org/p/the-homelab-almanac).
+- If you're unsure how to begin, start with [The Homelab Almanac](https://taggartinstitute.org/p/the-homelab-almanac)
 - [TryHackMe](https://tryhackme.com/)
 - [Hack The Box Labs](https://www.hackthebox.com/hacker/hacking-labs)
 - [Port Swigger Web Security Labs](https://portswigger.net/web-security/all-labs)
