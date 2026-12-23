@@ -20,8 +20,9 @@ Made with ❤️. Contribute [here](https://github.com/hotelcasper/getstartedinc
 - [Ben Eater - Networking Tutorial Playlist](https://www.youtube.com/watch?v=XaGXPObx2Gs&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW)
 - [Practical Networking - Networking Fundamentals Playlist](https://www.youtube.com/watch?v=bj-Yfakjllc&list=PLIFyRwBY_4bRLmKfP1KnZA6rZbRHtxmXi)
 
-### Containers
+### Containers and Virtual Machines
 - [A Practical Introduction to Container Terminology](https://developers.redhat.com/blog/2018/02/22/container-terminology-practical-introduction)
+- [Containers vs. Virtual Machines](https://ubuntu.com/blog/containerization-vs-virtualization)
 
 ## Courses and Labs
 *Creating your own labs is one of the best ways to practice cybersecurity concepts and gain hands-on experience in a realistic environment. 
